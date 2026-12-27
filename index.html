@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAV DARBAR - Login</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;color:#fff;
+ font-family:Georgia,serif;
+ background:
+ linear-gradient(180deg,rgba(15,5,3,.35),rgba(15,5,3,.97)),
+ url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000') center/cover fixed;
+ display:flex;align-items:center;justify-content:center;
+ padding:22px 14px;
+}
+.container{width:100%;max-width:430px;text-align:center}
+.brand{font-size:43px;font-weight:bold;color:#ffc64f;text-shadow:0 2px 15px #a65a00}
+.crown{font-size:53px}
+.tag{color:#f5d69a;letter-spacing:3px;font-size:12px;margin:8px 0 25px}
+.panel{
+ background:rgba(24,8,5,.94);
+ border:2px solid #d99a25;border-radius:30px;
+ padding:28px 20px;box-shadow:0 0 35px #000;
+}
+h2{font-size:32px;color:#ffe2a5;margin:5px}
+.sub{color:#e5c99b;margin:10px 0 25px}
+input{
+ width:100%;padding:17px;margin:9px 0;
+ border:1.5px solid #d99a25;border-radius:35px;
+ background:#1d100d;color:white;font-size:16px;
+}
+input::placeholder{color:#c5b4a5}
+button{
+ width:100%;padding:17px;margin-top:17px;
+ border:0;border-radius:35px;background:linear-gradient(90deg,#ffd36d,#e69a14);
+ color:#211006;font-size:19px;font-weight:bold;
+}
+.switch{margin-top:22px;color:#eee}
+.switch span{color:#ffc64f;font-weight:bold;cursor:pointer}
+.note{color:#e8c98f;font-style:italic;margin-top:24px;font-size:14px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="container">
+ <div class="crown">👑</div>
+ <div class="brand">PAV DARBAR</div>
+ <div class="tag">ROYAL FOOD EXPERIENCE</div>
+
+ <div class="panel">
+  <div id="login">
+   <h2>Welcome Back!</h2>
+   <p class="sub">Login to your account</p>
+   <input type="tel" placeholder="📱 Mobile Number" maxlength="10">
+   <input type="password" placeholder="🔒 Password">
+   <button onclick="alert('Login system will be connected with secure backend soon.')">LOGIN</button>
+   <div class="switch">New here? <span onclick="showSignup()">Create Account</span></div>
+  </div>
+
+  <div id="signup" class="hidden">
+   <h2>Create Account</h2>
+   <p class="sub">Join the royal food family</p>
+   <input type="text" placeholder="Your Full Name">
+   <input type="tel" placeholder="Mobile Number" maxlength="10">
+   <input type="password" placeholder="Create Password">
+   <input type="password" placeholder="Confirm Password">
+   <button onclick="alert('Secure account registration will be connected soon.')">SIGN UP</button>
+   <div class="switch">Already a member? <span onclick="showLogin()">Login</span></div>
+  </div>
+ </div>
+ <div class="note">Delicious Food • Fast Service • Great Taste</div>
+</div>
+
+<script>
+function showSignup(){
+ document.getElementById('login').classList.add('hidden');
+ document.getElementById('signup').classList.remove('hidden');
+}
+function showLogin(){
+ document.getElementById('signup').classList.add('hidden');
+ document.getElementById('login').classList.remove('hidden');
+}
+</script>
+</body>
+</html>
